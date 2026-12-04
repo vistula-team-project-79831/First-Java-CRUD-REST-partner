@@ -1,0 +1,53 @@
+### Requests for IntelliJ IDEA HTTP Client (or VS Code REST Client)
+### Start the app first, then click the green arrow next to a request.
+
+### Get all customers
+GET http://localhost:8080/api/customers
+
+### Get one customer
+GET http://localhost:8080/api/customers/1
+
+### Customer that does not exist (404)
+GET http://localhost:8080/api/customers/999
+
+### Filter by name
+GET http://localhost:8080/api/customers?name=John
+
+### Create customer (201)
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "Maria",
+  "lastName": "Wisniewska",
+  "email": "maria@example.com"
+}
+
+### Create customer with wrong data (400)
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "",
+  "lastName": "Test",
+  "email": "not-an-email"
+}
+
+### Update customer (200)
+PUT http://localhost:8080/api/customers/1
+Content-Type: application/json
+
+{
+  "firstName": "John",
+  "lastName": "Smith-Updated",
+  "email": "john.updated@example.com"
+}
+
+### Delete customer (204)
+DELETE http://localhost:8080/api/customers/3
+
+### App info
+GET http://localhost:8080/api/info
+
+### Statistics (added by partner)
+GET http://localhost:8080/api/customers/statistics
