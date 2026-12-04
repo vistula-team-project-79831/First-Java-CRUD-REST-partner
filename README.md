@@ -4,7 +4,7 @@ Simple Spring Boot application for managing customers.
 It has a small web page (GUI) and a REST API. Both of them use the same database,
 so if you add a customer on the page you will also see it in the API and the other way.
 
-**Student ID:** 12345 <!-- TODO: change to your real student ID -->
+**Student ID:** 79836
 
 ## Technologies
 
@@ -146,7 +146,7 @@ curl http://localhost:8080/api/info
 ```
 ```json
 {
-  "studentId" : "12345",
+  "studentId" : "79836",
   "applicationName" : "First-Java-CRUD-REST",
   "version" : "1.0.0"
 }
